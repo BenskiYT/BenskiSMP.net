@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071426">
+  <title>BenskiSMP – Dein Server. Deine Community.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="BenskiSMP Startseite"><span class="brand-mark">B</span><span>BENSKI<span class="blue">SMP</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menü öffnen">☰</button>
+    <nav id="nav">
+      <button class="nav-link active" data-page="home">Start</button>
+      <button class="nav-link" data-page="stats">Spieler-Stats</button>
+      <button class="nav-link" data-page="leaderboard">Rangliste</button>
+      <button class="nav-link" data-page="shop">Gems-Shop</button>
+      <button class="nav-link" data-page="premium">Premium</button>
+      <button class="nav-link" data-page="clans">Clans</button>
+    </nav>
+    <button class="login-button" id="loginButton">Spieler-Login</button>
+  </header>
+
+  <main>
+    <section class="page active" id="home">
+      <div class="hero">
+        <div class="eyebrow"><span class="live-dot"></span> DEIN MINECRAFT-SERVER</div>
+        <h1>Dein Server.<br><span class="gradient-text">Deine Community.</span></h1>
+        <p class="hero-copy">Willkommen auf BenskiSMP. Entdecke Spieler, Statistiken, Clans und den Server-Shop an einem Ort.</p>
+        <div class="hero-actions">
+          <button class="primary-button" data-go="stats">Spieler entdecken <span>↗</span></button>
+          <button class="secondary-button" id="copyIp">BenskiSMP.net kopieren</button>
+        </div>
+        <div class="copy-feedback" id="copyFeedback" aria-live="polite"></div>
+        <div class="hero-foot"><span>JAVA EDITION</span><i></i><span>COMMUNITY</span><i></i><span>ECONOMY</span></div>
+      </div>
+      <div class="section-heading"><div><div class="eyebrow">DIE COMMUNITY</div><h2>Alles auf einen Blick.</h2></div><span class="muted small">VORSCHAU · DEMODATEN</span></div>
+      <div class="stat-grid">
+        <article class="metric-card"><span class="metric-icon">♙</span><span class="metric-label">Registrierte Spieler</span><strong>1.284</strong><small>Community</small></article>
+        <article class="metric-card"><span class="metric-icon purple">◆</span><span class="metric-label">Gems im Umlauf</span><strong>84.520</strong><small>Server-Währung</small></article>
+        <article class="metric-card"><span class="metric-icon gold">♛</span><span class="metric-label">Premium-Spieler</span><strong>126</strong><small>Premium-Mitglieder</small></article>
+        <article class="metric-card"><span class="metric-icon green">⌂</span><span class="metric-label">Aktive Clans</span><strong>38</strong><small>Community-Clans</small></article>
+      </div>
+      <div class="notice"><span>ⓘ</span><div><b>Website-Vorschau</b><p>Die angezeigten Werte sind Beispieldaten. Echte Minecraft-Daten erscheinen erst, wenn das Server-Plugin und die Datenbank verbunden sind.</p></div></div>
+    </section>
+
+    <section class="page" id="stats">
+      <div class="page-heading"><div class="eyebrow">SPIELERBEREICH</div><h1>Spieler-<span class="gradient-text">Statistiken</span></h1><p>Finde ein Spielerprofil und sieh dir die wichtigsten Serverwerte an.</p></div>
+      <div class="search-panel"><input id="playerSearch" placeholder="Minecraft-Spieler suchen …" autocomplete="off"><button class="primary-button" id="searchPlayer">Suchen</button></div>
+      <div class="profile-card">
+        <div class="avatar">B</div><div class="profile-main"><div class="eyebrow">BEISPIEL-PROFIL</div><h2 id="profileName">Benski_YT</h2><span class="status-pill">Premium-Mitglied</span></div><span class="profile-rank">★ PREMIUM</span>
+      </div>
+      <div class="stat-grid">
+        <article class="metric-card"><span class="metric-label">Kontostand</span><strong>$125.000</strong><small>Ingame-Geld</small></article>
+        <article class="metric-card"><span class="metric-label">Gems</span><strong>2.500</strong><small>Premium-Währung</small></article>
+        <article class="metric-card"><span class="metric-label">Keys</span><strong>15</strong><small>Alle Schlüssel</small></article>
+        <article class="metric-card"><span class="metric-label">Spielzeit</span><strong>128 h</strong><small>Gesamt</small></article>
+      </div>
+    </section>
+
+    <section class="page" id="leaderboard">
+      <div class="page-heading"><div class="eyebrow">COMMUNITY</div><h1>Die <span class="gradient-text">Rangliste</span></h1><p>Vergleiche deine Fortschritte mit anderen Spielern.</p></div>
+      <div class="table-wrap"><table><thead><tr><th>PLATZ</th><th>SPIELER</th><th>GELD</th><th>GEMS</th><th>RANG</th></tr></thead><tbody>
+        <tr><td class="place">01</td><td><b>BlockMeister</b></td><td>$8.450.000</td><td>12.400</td><td><span class="status-pill">Premium</span></td></tr>
+        <tr><td class="place">02</td><td><b>EnderKing</b></td><td>$6.120.000</td><td>9.800</td><td>Spieler</td></tr>
+        <tr><td class="place">03</td><td><b>Benski_YT</b></td><td>$5.750.000</td><td>8.250</td><td><span class="status-pill">Premium</span></td></tr>
+        <tr><td>04</td><td><b>CraftNova</b></td><td>$4.200.000</td><td>6.100</td><td>Spieler</td></tr>
+      </tbody></table></div>
+      <p class="muted small">Demodaten – die echte Rangliste wird später automatisch aus dem Server geladen.</p>
+    </section>
+
+    <section class="page" id="shop">
+      <div class="page-heading"><div class="eyebrow">SERVER-SHOP</div><h1>Gems <span class="gradient-text">Shop</span></h1><p>Dein zentraler Ort für Gems und besondere Community-Vorteile.</p></div>
+      <div class="notice"><span>ⓘ</span><div><b>Noch nicht verfügbar</b><p>Der Shop ist zunächst eine Design-Vorschau. Käufe werden erst nach Einrichtung einer sicheren Zahlungsabwicklung aktiviert.</p></div></div>
+      <div class="shop-grid">
+        <article class="shop-card"><div class="gem-art">◆</div><h3>Starter Gems</h3><strong>500 Gems</strong><p class="muted">Kleines Gem-Paket</p><button class="secondary-button" disabled>Demnächst</button></article>
+        <article class="shop-card featured"><div class="gem-art">◆</div><span class="tag">BELIEBT</span><h3>Pro Gems</h3><strong>1.500 Gems</strong><p class="muted">Mittleres Gem-Paket</p><button class="secondary-button" disabled>Demnächst</button></article>
+        <article class="shop-card"><div class="gem-art">◆</div><h3>Ultra Gems</h3><strong>5.000 Gems</strong><p class="muted">Großes Gem-Paket</p><button class="secondary-button" disabled>Demnächst</button></article>
+      </div>
+    </section>
+
+    <section class="page" id="premium">
+      <div class="page-heading"><div class="eyebrow">MITGLIEDSCHAFT</div><h1>BenskiSMP <span class="gradient-text">Premium</span></h1><p>Mehr Möglichkeiten für deine Zeit auf dem Server.</p></div>
+      <div class="premium-card"><div class="premium-crown">♛</div><div class="eyebrow">PREMIUM-RANG</div><h2>Premium</h2><div class="price">4,00 € <span>/ Monat</span></div><ul><li>Premium-Rang auf dem Server</li><li>Premium-Kennzeichnung im Spielerprofil</li><li>Weitere Vorteile werden vom Serverteam festgelegt</li></ul><button class="primary-button" disabled>Demnächst verfügbar</button><p class="muted tiny">Noch keine Zahlung möglich. Die Abo-Funktion wird erst nach Einrichtung und Prüfung aktiviert.</p></div>
+    </section>
+
+    <section class="page" id="clans">
+      <div class="page-heading"><div class="eyebrow">COMMUNITY</div><h1>Clan-<span class="gradient-text">Übersicht</span></h1><p>Finde einen Clan oder entdecke die Teams auf BenskiSMP.</p></div>
+      <div class="clan-grid"><article class="clan-card"><div class="clan-badge">BSK</div><div><h3>BSK</h3><p class="muted">Community · 12 Mitglieder</p></div><span class="status-pill">Aktiv</span></article><article class="clan-card"><div class="clan-badge purple-bg">END</div><div><h3>EnderCrew</h3><p class="muted">Building · 8 Mitglieder</p></div><span class="status-pill">Aktiv</span></article><article class="clan-card"><div class="clan-badge gold-bg">NXT</div><div><h3>NextLevel</h3><p class="muted">Economy · 6 Mitglieder</p></div><span class="status-pill">Aktiv</span></article></div>
+      <p class="muted small">Beispiel-Clans. Die echten Clan-Daten werden später mit dem Minecraft-Server verbunden.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">B</span><span>BENSKI<span class="blue">SMP</span></span></a><span>© 2026 BenskiSMP · Website-Prototyp</span><span class="muted">Dein Server. Deine Community.</span></footer>
+  <dialog id="loginDialog"><form method="dialog" class="login-dialog"><button class="close" aria-label="Schließen">×</button><div class="eyebrow">SPIELERBEREICH</div><h2>Spieler-Login</h2><p class="muted">Der sichere Login wird im nächsten Schritt mit der Datenbank eingerichtet.</p><label>Minecraft-Name oder E-Mail<input placeholder="Dein Benutzername" disabled></label><label>Passwort<input type="password" placeholder="Passwort" disabled></label><button class="primary-button" disabled>Login demnächst verfügbar</button></form></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
